@@ -1,6 +1,18 @@
+<<<<<<< HEAD
 streamlit>=1.49
 yfinance>=0.2.50
 pandas>=2.2
 numpy>=1.26
 plotly>=5.24
 pytest>=8.0
+=======
+
+streamlit
+yfinance
+pandas
+numpy
+plotly
+ta
+python-dotenv
+pytest
+>>>>>>> 172e047b894e8ffdb9a77e32ac8912f88b713545

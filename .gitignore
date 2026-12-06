@@ -1,7 +1,16 @@
+<<<<<<< HEAD
 .venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 *.db
 .env
+=======
+
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+>>>>>>> 172e047b894e8ffdb9a77e32ac8912f88b713545
 .streamlit/secrets.toml

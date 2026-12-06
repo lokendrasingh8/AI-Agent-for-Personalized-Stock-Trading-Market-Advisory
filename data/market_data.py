@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import yfinance as yf
 
 
@@ -49,3 +50,21 @@ def get_company_info(ticker: str) -> dict:
         return yf.Ticker(ticker).info or {}
     except Exception:
         return {}
+=======
+
+import yfinance as yf
+import pandas as pd
+
+
+def get_stock_data(symbol: str, period: str = "1y") -> pd.DataFrame:
+    """Fetch historical stock data."""
+    ticker = yf.Ticker(symbol)
+    data = ticker.history(period=period, auto_adjust=True)
+
+    if data.empty:
+        raise ValueError(
+            f"No market data found for {symbol}. Check the symbol."
+        )
+
+    return data.dropna()
+>>>>>>> 172e047b894e8ffdb9a77e32ac8912f88b713545
