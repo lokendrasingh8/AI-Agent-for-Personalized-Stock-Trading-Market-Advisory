@@ -562,4 +562,3 @@ else:
         "Choose a stock, risk tolerance, and investment horizon, "
         "then click Analyze Stock."
     )
->>>>>>> 172e047b894e8ffdb9a77e32ac8912f88b713545
