@@ -13,7 +13,6 @@ from database.db_manager import (
     save_paper_trade,
     save_watchlist,
 )
-
 st.set_page_config(
     page_title="AI Stock Advisory",
     page_icon=":material/trending_up:",
