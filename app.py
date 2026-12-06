@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
@@ -13,7 +13,6 @@ from database.db_manager import (
     init_db,
     save_paper_trade,
     save_watchlist,
-=======
 
 import streamlit as st
 import plotly.graph_objects as go
@@ -23,7 +22,6 @@ from analytics.indicators import calculate_indicators
 from analytics.risk_analysis import (
     calculate_risk,
     personalize_analysis,
->>>>>>> 172e047b894e8ffdb9a77e32ac8912f88b713545
 )
 
 
